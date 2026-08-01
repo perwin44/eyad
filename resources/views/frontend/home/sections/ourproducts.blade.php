@@ -1,0 +1,4 @@
+
+
+    <livewire:products />
+
